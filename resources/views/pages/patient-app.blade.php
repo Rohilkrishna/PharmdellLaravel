@@ -11,7 +11,7 @@
     <p class="hero-sub reveal">All your pharmacy needs on one Platform</p>
     <div class="cta reveal">
       <a class="btn btn-primary" href="{{ route('book-demo') }}"><span>Request a Demo</span></a>
-      <button class="btn btn-ghost" type="button"><span>Start Trial</span></button>
+      <a class="btn btn-ghost" href="{{ route('contact') }}"><span>Start Trial</span></a>
     </div>
   </section>
 
@@ -49,7 +49,7 @@
         </div>
         <ul class="price-list"><li>1500 Free deliveries per month</li><li>2 Pence per delivery after 1500</li></ul>
         <ul class="price-perks"><li>Free staff training</li><li>Email support</li><li>No Contract</li><li>Whatsapp support</li><li>30 Days cancellation</li><li>Unlimited Drivers</li><li>1 Month free for 1st branch</li><li>Unlimited Patients</li></ul>
-        <button class="btn btn-primary price-cta"><span>Start 1 month free trial</span></button>
+        <a class="btn btn-primary price-cta" href="{{ route('contact') }}"><span>Start 1 month free trial</span></a>
       </div>
       <div class="price-card">
         <div class="price-head">

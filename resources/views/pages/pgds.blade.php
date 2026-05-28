@@ -13,7 +13,7 @@
     <p class="hero-sub reveal pgd-hero-sub">so your team can focus on what matters the most: your patients</p>
     <div class="cta reveal">
       <a class="btn btn-primary" href="{{ route('book-demo') }}"><span>Request a Demo</span></a>
-      <button class="btn btn-ghost"><span>Start Trial</span></button>
+      <a class="btn btn-ghost" href="{{ route('contact') }}"><span>Start Trial</span></a>
     </div>
   </section>
 
@@ -75,7 +75,7 @@
         </div>
         <p class="pgd-per-year">Per Year for all PGDs</p>
         <ul class="sts-perks pgd-perks"><li>Free staff training</li><li>Email support</li><li>All PGDs</li><li>Whatsapp support</li></ul>
-        <button class="btn btn-primary price-cta"><span>Request a callback</span></button>
+        <a class="btn btn-primary price-cta" href="{{ route('contact') }}"><span>Request a callback</span></a>
       </div>
     </div>
   </section>

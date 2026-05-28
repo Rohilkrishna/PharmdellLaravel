@@ -17,7 +17,7 @@
     <p class="hero-sub reveal">Promote services, boost bookings, and connect with your app</p>
     <div class="cta reveal">
       <a class="btn btn-primary" href="{{ route('book-demo') }}"><span>Request a Demo</span></a>
-      <button class="btn btn-ghost" type="button"><span>Start Trial</span></button>
+      <a class="btn btn-ghost" href="{{ route('contact') }}"><span>Start Trial</span></a>
     </div>
   </section>
 
@@ -25,8 +25,8 @@
   <section class="web-showcase-section"
     x-data="{
       slide: 0, n: 5,
-      slides: ['web-first','web-neils','web-elm-park','web-msn','web-saviour'],
-      labels: ['First Website', &quot;Neil's Pharmacy&quot;, 'Elm Park Pharmacy', 'MSN Pharmacy', 'Saviour Pharmacy'],
+      slides: ['web-reliance','web-neils','web-elm-park','web-msn','web-saviour'],
+      labels: ['Reliance Pharmacy', &quot;Neil's Pharmacy&quot;, 'Elm Park Pharmacy', 'MSN Pharmacy', 'Saviour Pharmacy'],
       paused: false,
       init() { setInterval(() => { if(!this.paused) this.slide = (this.slide+1) % this.n }, 3000) },
       prev() { this.slide = (this.slide - 1 + this.n) % this.n },
@@ -207,16 +207,13 @@
         </ul>
         <a class="btn btn-ghost price-cta web-contact-btn" href="{{ route('contact') }}"><span>Contact Us</span></a>
       </div>
-      <div class="price-card">
-        <div class="web-premium-head">
-          <h3 class="web-plan-name">Premium Website</h3>
-          <a class="btn btn-ghost web-contact-btn-sm" href="{{ route('contact') }}"><span>Contact Us</span></a>
-        </div>
+      <div class="price-card" style="display:flex;flex-direction:column;">
+        <h3 class="web-plan-name">Premium Website</h3>
         <p class="web-everything-label">Everything in standard</p>
         <ul class="price-perks web-perks web-premium-perks">
           <li>Custom made design</li><li>Animations and Transitions</li>
         </ul>
-        <a class="btn btn-primary price-cta" href="{{ route('contact') }}"><span>Contact Us</span></a>
+        <a class="btn btn-primary price-cta" href="{{ route('contact') }}" style="margin-top:auto;"><span>Contact Us</span></a>
       </div>
     </div>
   </section>

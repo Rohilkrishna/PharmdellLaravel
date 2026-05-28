@@ -1,7 +1,7 @@
 @extends('layouts.app')
 @section('content')
 <div class="page da-page" x-data="{ mounted:false, stsActive:0, stsPaused:false,
-  init(){ setTimeout(()=>this.mounted=true,50); setInterval(()=>{ if(!this.stsPaused) this.stsActive=(this.stsActive+1)%4; },2000); }}"
+  init(){ setTimeout(()=>this.mounted=true,50); setInterval(()=>{ if(!this.stsPaused) this.stsActive=(this.stsActive+1)%4; },2000); this.$watch('stsActive', val=>{ if(val<0) return; const list=this.$el.querySelector('.sts-list'); const item=list&&list.querySelectorAll('.accordion-item')[val]; if(!list||!item) return; list.scrollTo({top:item.offsetTop-list.offsetTop-8,behavior:'smooth'}); }); }}"
   :class="{'is-mounted':mounted}"
   @mousemove="let r=$el.getBoundingClientRect();$el.style.setProperty('--mx',((event.clientX-r.left)/r.width*100)+'%');$el.style.setProperty('--my',((event.clientY-r.top)/r.height*100)+'%')">
   <div class="bg-glow da-glow" aria-hidden="true"></div>
@@ -13,7 +13,7 @@
     <p class="hero-sub reveal">All your pharmacy needs on one Platform</p>
     <div class="cta reveal">
       <a class="btn btn-primary" href="{{ route('book-demo') }}"><span>Request a Demo</span></a>
-      <button class="btn btn-ghost"><span>Start Trial</span></button>
+      <a class="btn btn-ghost" href="{{ route('contact') }}"><span>Start Trial</span></a>
     </div>
   </section>
 
