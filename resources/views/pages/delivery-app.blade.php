@@ -68,6 +68,9 @@
         <h2 class="sms-heading">Automated patient updates</h2>
         <p class="body-text">Automatically notify patients when their delivery is on the way and when it has been completed — reducing missed deliveries and inbound calls.</p>
       </div>
+      <div class="platform-media sms-media">
+        <img class="phone-image" src="{{ asset('images/sms image 1.png') }}" alt="SMS Notifications" draggable="false">
+      </div>
     </div>
 
     <div x-show="platform === 'pharmacy'" class="platform-body">

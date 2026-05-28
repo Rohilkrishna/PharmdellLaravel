@@ -79,9 +79,8 @@
       solTab: 0, paused: false,
       tabs: [
         { id:'digital', label:'Digital Pharmacy', badge:null, title:'Build Your Digital Pharmacy', body:'Create a professional online presence that patients trust, with seamless booking, prescription ordering, and 24/7 accessibility.', bullets:['Online prescription ordering','Service bookings 24/7','Patient health records','Digital consultations'] },
-        { id:'nhs', label:'NHS Revenue', badge:'£8k+ revenue', title:'Maximise Your NHS Revenue', body:'Streamline NHS service delivery with automated workflows, reducing admin overhead while increasing the range of services you can offer.', bullets:['NHS service promotion page','Automated patient reminders','Claim management tools','Integrated PMR sync'] },
+        { id:'nhs', label:'NHS Revenue', badge:'£8k+ revenue', title:'Maximise Your NHS Revenue', body:'Streamline NHS service delivery with automated workflows, reducing admin overhead while increasing the range of services you can offer.', bullets:['NHS service promotion page','Automated patient reminders','Pre consultation forms'] },
         { id:'private', label:'Private Treatments', badge:'£4.2k+ revenue', title:'Grow Your Private Treatments', body:'Offer and promote private treatments online, from weight loss and travel clinics to women\'s and men\'s health services.', bullets:['Promote private services online','Accept online bookings and payments','Attract new private patients','Increase private treatment revenue'] },
-        { id:'efficiency', label:'Increase Efficiency', badge:null, title:'Increase Pharmacy Efficiency', body:'Automate routine tasks, reduce manual workload, and let your team focus on patient care rather than paperwork.', bullets:['Automated dispensing alerts','Staff task management','Real-time reporting dashboard','Inventory tracking'] },
       ],
       init() { setInterval(() => { if(!this.paused) this.solTab = (this.solTab+1) % this.tabs.length }, 2000) }
     }"
@@ -158,27 +157,7 @@
           <div class="wsol-mock-summary">
             <span>● Weight Loss · Hope Street Pharmacy</span>
             <span>● Clinical questionnaire</span>
-            <span>● Payment taken only <strong>after approval</strong></span>
           </div>
-        </div>
-        {{-- Efficiency --}}
-        <div class="wsol-mock" x-show="tabs[solTab].id==='efficiency'">
-          <div class="wsol-mock-bar">
-            <span class="wsol-mock-dot"></span><span class="wsol-mock-dot"></span><span class="wsol-mock-dot"></span>
-          </div>
-          <div class="wsol-mock-body">
-            <p class="wsol-mock-label">Today's Overview</p>
-            <div class="wsol-mock-stats">
-              <div class="wsol-mock-stat"><span class="wsol-mock-stat-val">48</span><span>Dispensed</span></div>
-              <div class="wsol-mock-stat"><span class="wsol-mock-stat-val">12</span><span>Pending</span></div>
-              <div class="wsol-mock-stat"><span class="wsol-mock-stat-val">3</span><span>Alerts</span></div>
-            </div>
-            <div class="wsol-mock-task-label">Staff Tasks</div>
-            <div class="wsol-mock-task done"><span class="wsol-mock-task-check">✓</span>Check fridge temperature</div>
-            <div class="wsol-mock-task"><span class="wsol-mock-task-check"></span>CD balance count</div>
-            <div class="wsol-mock-task"><span class="wsol-mock-task-check"></span>Reorder amoxicillin</div>
-          </div>
-          <div class="wsol-mock-footer"><span class="wsol-mock-dot-orange"></span> Real-time updates</div>
         </div>
       </div>
 
@@ -214,7 +193,7 @@
   <section class="pricing-section da-full-bleed">
     <div class="optimise-swirl" aria-hidden="true"></div>
     <h2 class="section-title center white">Plans that fit your scale</h2>
-    <p class="section-sub center on-dark">Simple, transparent pricing that grows with you. Try any plan free for 30 days.</p>
+    <p class="section-sub center on-dark">Simple, transparent pricing that grows with you.</p>
     <div class="pricing-grid web-pricing-grid">
       <div class="price-card">
         <h3 class="web-plan-name">Standard Website</h3>

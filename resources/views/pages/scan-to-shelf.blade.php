@@ -23,8 +23,8 @@
       <ul class="sts-list accordion-list safe-accordion"
         @mouseenter="stsPaused=true;stsActive=-1" @mouseleave="stsPaused=false;stsActive=0">
         @foreach([
-          ['QR Code Scanning','Scan QR Code to book and complete delivery to ensure no wrong parcel is delivered'],
-          ['Shelf Audit','Perform regular shelf audits to ensure stock levels are accurate and compliant'],
+          ['QR Code Scanning','Scan QR code to place the bag on shelf and before handout so no wrong bag is handed out.'],
+          ['Shelf Audit','Perform regular shelf audits to know which bags are there for more than 28 days'],
           ['CD Expiry Warning','Automatic warnings when controlled drugs are approaching their expiry date'],
           ['Scan before handout','Scan prescriptions before handout to ensure the right medication goes to the right patient'],
         ] as $i => [$featureTitle,$featureBody])
@@ -68,7 +68,7 @@
   <section class="pricing-section sts-pricing-section da-full-bleed">
     <div class="optimise-swirl" aria-hidden="true"></div>
     <h2 class="section-title center white">Plans that fit your scale</h2>
-    <p class="section-sub center on-dark">Simple, transparent pricing that grows with you. Try any plan free for 30 days.</p>
+    <p class="section-sub center on-dark">Simple, transparent pricing that grows with you.</p>
     <div class="sts-pricing-wrap">
       <div class="price-card sts-price-card">
         <div class="price-head">
@@ -77,8 +77,8 @@
           <div class="price-amount"><span class="currency">£</span><span class="value">10</span><span class="vat">+VAT</span></div>
         </div>
         <p class="sts-unlimited-label">Unlimited</p>
-        <ul class="sts-perks"><li>Free staff training</li><li>Email support</li><li>No Contract</li><li>Whatsapp support</li><li>30 Days cancellation</li><li>Unlimited Drivers</li><li>1 Month free</li><li>Unlimited Patients</li></ul>
-        <button class="btn btn-primary price-cta"><span>Start 1 month free trial</span></button>
+        <ul class="sts-perks"><li>Free staff training</li><li>Email support</li><li>No Contract</li><li>Whatsapp support</li><li>30 Days cancellation</li><li>Unlimited Patients</li></ul>
+        <button class="btn btn-primary price-cta"><span>Contact Us</span></button>
       </div>
     </div>
   </section>

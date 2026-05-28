@@ -8,7 +8,7 @@
   <div class="da-tabs-wrap"><x-feature-tabs active="pgds" /></div>
 
   <section class="da-hero">
-    <h1 class="da-title reveal">Smarter Way to Deliver Clinical Servic<span class="grad">es</span></h1>
+    <h1 class="da-title reveal">Smarter Way to Deliver Clinical Services</h1>
     <p class="hero-sub reveal pgd-hero-sub">Our all-in-one platform is designed to simplify clinical service delivery,</p>
     <p class="hero-sub reveal pgd-hero-sub">so your team can focus on what matters the most: your patients</p>
     <div class="cta reveal">
